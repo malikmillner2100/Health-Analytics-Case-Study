@@ -2,7 +2,7 @@
 
 ## 📌 Task
 
-Analyze a standard hekthcare dataset and see what I can pull from it.
+Analyze a standard healthcare dataset and see what I can pull from it.
 
 ### 1. How many unique users exist in the logs dataset?
 
